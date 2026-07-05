@@ -1,0 +1,11 @@
+server/__pycache__
+server/.venv
+server/uv.lock
+server/.env
+web/.env
+web/.env.local
+web/node_modules
+web/.next
+.vercel
+server/.vercel
+web/.vercel

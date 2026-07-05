@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  --wine: #49111c;
+  --sand: #a9927d;
+  --earth: #5e503f;
+  --background: #0a0908;
+  --foreground: #f2f4f3;
+  --muted: #a9927d;
+  --border: #5e503f99;
+  --surface: #5e503f1a;
+  --surface-elevated: #0a09084d;
+  --input: #5e503f33;
+  --card: #0a0908cc;
+  --header: #0a0908e6;
+  --on-accent: #f2f4f3;
+}
+
+[data-theme="light"] {
+  --background: #f2f4f3;
+  --foreground: #0a0908;
+  --muted: #5e503f;
+  --border: #a9927d66;
+  --surface: #ffffffd9;
+  --surface-elevated: #ffffff;
+  --input: #ffffff;
+  --card: #ffffff;
+  --header: #f2f4f3f2;
+  --on-accent: #f2f4f3;
+}
+
+@theme inline {
+  --color-wine: var(--wine);
+  --color-sand: var(--sand);
+  --color-earth: var(--earth);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-input: var(--input);
+  --color-card: var(--card);
+  --color-header: var(--header);
+  --color-on-accent: var(--on-accent);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
